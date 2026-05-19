@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduConduct - Gestión Conductual Inteligente para Aulas Modernas</title>
+    <meta name="description"
+        content="Descubre EduConduct, la aplicación móvil líder para el seguimiento, evaluación socioemocional y generación de reportes de conducta estudiantil en tiempo real.">
+
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Material Symbols / FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!-- Efecto de Fondo Brillante (Gradients radiales) -->
+    <div class="bg-glow glow-top"></div>
+    <div class="bg-glow glow-bottom"></div>
+
+    <!-- Navegación -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-group">
+                <img src="./assets/logo.png" alt="EduConduct Logo" class="nav-logo">
+                <span class="logo-text">Edu<span class="highlight">Conduct</span></span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#features" class="nav-link">Características</a>
+                <a href="#how-it-works" class="nav-link">Cómo Funciona</a>
+                <a href="#inclusion" class="nav-link">Inclusión Escolar</a>
+                <a href="#reports" class="nav-link">Reportes PDF</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
+                    <i class="fa-solid fa-moon dark-icon"></i>
+                    <i class="fa-solid fa-sun light-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge-pill">
+                    <span class="badge-tag">Nueva Versión</span>
+                    <span class="badge-desc">Evaluación continua y reportes PDF integrados</span>
+                </div>
+                <h1 class="hero-title">Gestión Conductual <span class="highlight-gradient">Inteligente</span> para Aulas
+                    Modernas</h1>
+                <p class="hero-subtitle">
+                    Monitorea, evalúa y potencia el desarrollo socioemocional de tus alumnos en tiempo real. Diseñada
+                    para docentes que buscan agilidad, inclusión y analíticas precisas sin complicaciones.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#features" class="btn btn-gradient btn-lg">Explorar Funciones <i
+                            class="fa-solid fa-arrow-right ml-2"></i></a>
+                    <a href="#how-it-works" class="btn btn-outline btn-lg">Ver Demo Rápida <i
+                            class="fa-solid fa-play ml-2"></i></a>
+                </div>
+                <div class="hero-features-quick">
+                    <div class="quick-feat"><i class="fa-solid fa-check-circle text-cyan"></i> Persistencia 100% Local
+                    </div>
+                    <div class="quick-feat"><i class="fa-solid fa-check-circle text-cyan"></i> Programa USAER Integrado
+                    </div>
+                    <div class="quick-feat"><i class="fa-solid fa-check-circle text-cyan"></i> Sin Anuncios</div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="mockup-wrapper">
+                    <div class="mockup-frame">
+                        <img src="./assets/hero_mockup.png" alt="EduConduct App Interfaz" class="hero-mockup-img">
+                    </div>
+                    <div class="floating-badge badge-top">
+                        <i class="fa-solid fa-star text-amber"></i>
+                        <div class="fb-text">
+                            <span class="fb-title">Colaboración</span>
+                            <span class="fb-sub">+1 Puntos sumados</span>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-bottom">
+                        <i class="fa-solid fa-file-pdf text-red"></i>
+                        <div class="fb-text">
+                            <span class="fb-title">Reporte de Clase</span>
+                            <span class="fb-sub">Generado exitosamente</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barra de Estadísticas Destacadas -->
+    <section class="stats-banner">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-num">+15</div>
+                <div class="stat-label">Habilidades Personalizables</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+                <div class="stat-num">100%</div>
+                <div class="stat-label">Privacidad Local Segura</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+                <div class="stat-num">0s</div>
+                <div class="stat-label">Latencia en Evaluación con 'La Lupa'</div>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+                <div class="stat-num">2</div>
+                <div class="stat-label">Formatos Profesionales de PDF</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características Principales -->
+    <section class="features section-pad" id="features">
+        <div class="section-header text-center">
+            <span class="section-tag">Análisis a Fondo</span>
+            <h2 class="section-title">Diseñada para Docentes <span class="highlight">Exigentes</span></h2>
+            <p class="section-desc">Descubre todas las funciones que hacen de EduConduct la herramienta definitiva para
+                transformar la disciplina y motivación en el aula.</p>
+        </div>
+
+        <div class="features-grid">
+            <!-- Feature 1 -->
+            <div class="feature-card glass-card">
+                <div class="feat-icon-box bg-purple-glow">
+                    <i class="fa-solid fa-magnifying-glass text-purple"></i>
+                </div>
+                <h3 class="feat-title">Evaluación Rápida con 'La Lupa'</h3>
+                <p class="feat-desc">
+                    Un innovador modo de evaluación continua. Al presionar el botón de la lupa, se abre una hoja de
+                    calificación rápida que te permite registrar observaciones positivas o áreas de oportunidad y pasar
+                    inmediatamente al siguiente alumno en un flujo ininterrumpido.
+                </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card glass-card">
+                <div class="feat-icon-box bg-cyan-glow">
+                    <i class="fa-solid fa-sliders text-cyan"></i>
+                </div>
+                <h3 class="feat-title">Habilidades Personalizables</h3>
+                <p class="feat-desc">
+                    Despídete de los esquemas rígidos. Crea tus propias categorías y dimensiones (Empatía, Autocontrol,
+                    Esfuerzo, Participación) con íconos personalizados, colores distintivos y valores de puntuación
+                    específicos adaptados a tus criterios pedagógicos.
+                </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card glass-card">
+                <div class="feat-icon-box bg-indigo-glow">
+                    <i class="fa-solid fa-table-cells-large text-indigo"></i>
+                </div>
+                <h3 class="feat-title">Vistas Dinámicas: Lista y Cuadrícula</h3>
+                <p class="feat-desc">
+                    Adapta la interfaz a tu preferencia con un solo toque. Intercambia entre una vista de lista compacta
+                    para pasar asistencia rápidamente o una cuadrícula moderna de tarjetas visuales con los avatares e
+                    indicadores de puntos de cada alumno.
+                </p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature-card glass-card">
+                <div class="feat-icon-box bg-amber-glow">
+                    <i class="fa-solid fa-hand-holding-heart text-amber"></i>
+                </div>
+                <h3 class="feat-title">Soporte Inclusivo (USAER y Salud)</h3>
+                <p class="feat-desc">
+                    Fomenta una educación verdaderamente inclusiva. Registra si un estudiante forma parte del programa
+                    de apoyo USAER y anota condiciones específicas de salud o necesidades de aprendizaje para brindar
+                    una atención personalizada y oportuna.
+                </p>
+            </div>
+
+            <!-- Feature 5 -->
+            <div class="feature-card glass-card">
+                <div class="feat-icon-box bg-emerald-glow">
+                    <i class="fa-solid fa-chart-pie text-emerald"></i>
+                </div>
+                <h3 class="feat-title">Analíticas y Rankings (fl_chart)</h3>
+                <p class="feat-desc">
+                    Accede a estadísticas en tiempo real y visualiza el top 5 de alumnos destacados en comportamiento
+                    positivo, así como aquellos que necesitan apoyo adicional, facilitando la toma de decisiones e
+                    incentivos en clase.
+                </p>
+            </div>
+
+            <!-- Feature 6 -->
+            <div class="feature-card glass-card">
+                <div class="feat-icon-box bg-red-glow">
+                    <i class="fa-solid fa-shield-halved text-red"></i>
+                </div>
+                <h3 class="feat-title">Privacidad y Persistencia Local</h3>
+                <p class="feat-desc">
+                    Máxima seguridad garantizada. EduConduct funciona con persistencia local mediante almacenamiento
+                    seguro en el dispositivo. No necesitas conexión a internet, tus datos nunca se exponen a servidores
+                    externos y tu privacidad es absoluta.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Cómo Funciona (Interactivo) -->
+    <section class="how-it-works section-pad bg-darker" id="how-it-works">
+        <div class="section-header text-center">
+            <span class="section-tag">Flujo de Trabajo</span>
+            <h2 class="section-title">¿Cómo funciona <span class="highlight">EduConduct</span>?</h2>
+            <p class="section-desc">Cuatro pasos sencillos para tomar el control de la conducta y potenciar el éxito
+                estudiantil.</p>
+        </div>
+
+        <div class="step-interactive-container">
+            <!-- Tabs de los pasos -->
+            <div class="step-tabs">
+                <button class="step-tab active" data-step="1">
+                    <span class="step-num">01</span>
+                    <span class="step-name">Configura tus Clases</span>
+                </button>
+                <button class="step-tab" data-step="2">
+                    <span class="step-num">02</span>
+                    <span class="step-name">Registra a tus Alumnos</span>
+                </button>
+                <button class="step-tab" data-step="3">
+                    <span class="step-num">03</span>
+                    <span class="step-name">Evalúa con 'La Lupa'</span>
+                </button>
+                <button class="step-tab" data-step="4">
+                    <span class="step-num">04</span>
+                    <span class="step-name">Genera Reportes PDF</span>
+                </button>
+            </div>
+
+            <!-- Contenido de los pasos -->
+            <div class="step-content-box glass-card">
+                <!-- Paso 1 -->
+                <div class="step-pane active" id="step-pane-1">
+                    <div class="step-pane-info">
+                        <h3 class="pane-title">Crea y personaliza tus clases al instante</h3>
+                        <p class="pane-desc">
+                            Inicia definiendo el nombre de la materia, grado, sección y asignando un color distintivo de
+                            tema para identificar fácilmente tus aulas. Puedes administrar múltiples clases de manera
+                            organizada y con acceso inmediato.
+                        </p>
+                        <ul class="pane-list">
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Asignación de color de tema por clase
+                            </li>
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Almacenamiento seguro en la memoria
+                                local</li>
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Cambio instantáneo entre materias
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="step-pane-visual bg-gradient-purple">
+                        <i class="fa-solid fa-chalkboard-user step-big-icon"></i>
+                        <span class="visual-label">Matemáticas - 3ro A</span>
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="step-pane" id="step-pane-2">
+                    <div class="step-pane-info">
+                        <h3 class="pane-title">Perfiles completos y avatares divertidos</h3>
+                        <p class="pane-desc">
+                            Inscribe a tus estudiantes de manera manual o en bloque. Asigna fotos o elige entre avatares
+                            precargados (dinosaurio, león, flor, dado). Además, puedes habilitar su participación en
+                            USAER e indicar condiciones de salud clave.
+                        </p>
+                        <ul class="pane-list">
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Avatares personalizables y amigables
+                            </li>
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Registro de condiciones médicas o
+                                alergias</li>
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Indicador visual de puntos totales en
+                                el perfil</li>
+                        </ul>
+                    </div>
+                    <div class="step-pane-visual bg-gradient-cyan">
+                        <i class="fa-solid fa-user-graduate step-big-icon"></i>
+                        <span class="visual-label">Perfil Estudiantil</span>
+                    </div>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="step-pane" id="step-pane-3">
+                    <div class="step-pane-info">
+                        <h3 class="pane-title">Calificación ágil sin detener la clase</h3>
+                        <p class="pane-desc">
+                            El modo 'Lupa' despliega una hoja inferior (BottomSheet) con botones de habilidades
+                            positivas y aspectos a mejorar. Al otorgar puntos, el sistema notifica al instante y te
+                            permite pasar al alumno siguiente pulsando un solo botón.
+                        </p>
+                        <ul class="pane-list">
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Alertas automáticas al acumular 3
+                                faltas de conducta</li>
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Botón 'Siguiente' para evaluación en
+                                cadena</li>
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Retroalimentación visual y por sonido
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="step-pane-visual bg-gradient-amber">
+                        <i class="fa-solid fa-magnifying-glass-chart step-big-icon"></i>
+                        <span class="visual-label">Evaluación Activa</span>
+                    </div>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="step-pane" id="step-pane-4">
+                    <div class="step-pane-info">
+                        <h3 class="pane-title">Informes profesionales listos para compartir</h3>
+                        <p class="pane-desc">
+                            EduConduct compila todo el historial de eventos en documentos PDF formateados
+                            profesionalmente. Imprime o comparte resúmenes individuales para reuniones con padres o el
+                            resumen global de la clase para dirección.
+                        </p>
+                        <ul class="pane-list">
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Formateo automático en tamaño A4</li>
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Desglose por dimensiones
+                                socioemocionales</li>
+                            <li><i class="fa-solid fa-square-check text-cyan"></i> Guardado directo en el dispositivo y
+                                función de impresión</li>
+                        </ul>
+                    </div>
+                    <div class="step-pane-visual bg-gradient-red">
+                        <i class="fa-solid fa-file-pdf step-big-icon"></i>
+                        <span class="visual-label">Reporte PDF Generado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Especial: Inclusión y USAER -->
+    <section class="inclusion section-pad" id="inclusion">
+        <div class="inclusion-container">
+            <div class="inc-content">
+                <span class="section-tag">Educación para Todos</span>
+                <h2 class="section-title">Compromiso Total con la <span class="highlight-cyan">Inclusión Escolar</span>
+                </h2>
+                <p class="inclusion-desc">
+                    En las aulas actuales, cada alumno es único. EduConduct ha sido diseñada considerando a los docentes
+                    de educación especial y regular que trabajan en conjunto con la Unidad de Servicios de Apoyo a la
+                    Educación Regular (USAER).
+                </p>
+                <div class="inc-badges-grid">
+                    <div class="inc-badge glass-card">
+                        <i class="fa-solid fa-handshake-angle text-cyan text-3x"></i>
+                        <h4>Monitoreo USAER</h4>
+                        <p>Identificación discreta en lista para un seguimiento pedagógico coordinado.</p>
+                    </div>
+                    <div class="inc-badge glass-card">
+                        <i class="fa-solid fa-notes-medical text-red text-3x"></i>
+                        <h4>Alertas de Salud</h4>
+                        <p>Registro de alergias, condiciones médicas o requerimientos específicos de atención.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="inc-visual glass-card">
+                <div class="inc-card-header">
+                    <div class="dot-group">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span>Ficha de Identificación</span>
+                </div>
+                <div class="inc-mock-profile">
+                    <div class="inc-avatar"><i class="fa-solid fa-user-graduate"></i></div>
+                    <h3>Mateo Herrera</h3>
+                    <span class="pill pill-usaer">Alumno USAER Activo</span>
+                    <div class="inc-data-row">
+                        <span>Condición de Salud:</span>
+                        <strong>Asma leve / Alergia a nueces</strong>
+                    </div>
+                    <div class="inc-data-row">
+                        <span>Estado Conductual:</span>
+                        <span class="text-green font-bold">Excelente (24 pts)</span>
+                    </div>
+                    <div class="inc-progress">
+                        <div class="progress-bar" style="width: 85%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Reportes PDF -->
+    <section class="reports-showcase section-pad bg-darker" id="reports">
+        <div class="section-header text-center">
+            <span class="section-tag">Documentación Instantánea</span>
+            <h2 class="section-title">Reportes Profesionales en <span class="highlight-red">PDF</span></h2>
+            <p class="section-desc">Olvídate de pasar horas redactando informes. EduConduct hace el trabajo pesado por
+                ti con un solo clic.</p>
+        </div>
+
+        <div class="reports-grid">
+            <div class="report-card glass-card">
+                <div class="rep-icon"><i class="fa-solid fa-file-invoice text-red"></i></div>
+                <h3 class="rep-title">Reporte Individual del Alumno</h3>
+                <p class="rep-desc">
+                    Ideal para entregar a padres de familia o tutores. Incluye el resumen total de puntos, un estado
+                    cualitativo (Excelente, Buena, Necesita mejorar), desglose de puntos por habilidad socioemocional y
+                    una tabla detallada con fecha y hora de cada suceso registrado.
+                </p>
+                <div class="rep-preview-box">
+                    <div class="mock-table-line"><span>15/05 10:30</span> <span>Colaboración</span> <span
+                            class="text-green">+1</span></div>
+                    <div class="mock-table-line"><span>16/05 11:15</span> <span>Autocontrol</span> <span
+                            class="text-red">-1</span></div>
+                    <div class="mock-table-line"><span>17/05 09:00</span> <span>Esfuerzo</span> <span
+                            class="text-green">+1</span></div>
+                </div>
+            </div>
+
+            <div class="report-card glass-card">
+                <div class="rep-icon"><i class="fa-solid fa-users-viewfinder text-purple"></i></div>
+                <h3 class="rep-title">Resumen Ejecutivo de Clase</h3>
+                <p class="rep-desc">
+                    La herramienta perfecta para juntas de consejo técnico o reportes a dirección. Presenta en una tabla
+                    organizada a todos los estudiantes de la sección, sus puntuaciones acumuladas, su estado general, si
+                    pertenecen al programa USAER y sus condiciones de salud.
+                </p>
+                <div class="rep-preview-box bg-purple-tint">
+                    <div class="mock-table-line"><strong>Alumno</strong> <strong>Puntos</strong> <strong>Estado</strong>
+                    </div>
+                    <div class="mock-table-line"><span>Ana Torres</span> <span class="text-green">18</span>
+                        <span>Excelente</span></div>
+                    <div class="mock-table-line"><span>Luis Gómez</span> <span class="text-amber">2</span>
+                        <span>Mejorando</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ (Preguntas Frecuentes) -->
+    <section class="faq section-pad" id="faq">
+        <div class="section-header text-center">
+            <span class="section-tag">Dudas Resueltas</span>
+            <h2 class="section-title">Preguntas <span class="highlight">Frecuentes</span></h2>
+            <p class="section-desc">Todo lo que necesitas saber sobre el uso, privacidad y ventajas de EduConduct.</p>
+        </div>
+
+        <div class="faq-accordion">
+            <!-- FAQ Item 1 -->
+            <div class="faq-item glass-card">
+                <button class="faq-question" aria-expanded="false">
+                    <span>¿Se necesita conexión a internet para usar EduConduct?</span>
+                    <i class="fa-solid fa-chevron-down faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>No. EduConduct está construida con una robusta base de datos de persistencia local
+                        (SharedPreferences). Todas tus evaluaciones, perfiles y registros de alumnos se almacenan de
+                        forma segura y directa en tu dispositivo móvil, permitiéndote calificar en aulas sin acceso a
+                        Wi-Fi o datos móviles.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div class="faq-item glass-card">
+                <button class="faq-question" aria-expanded="false">
+                    <span>¿Puedo añadir mis propias categorías o modificar las existentes?</span>
+                    <i class="fa-solid fa-chevron-down faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>¡Absolutamente! En la pantalla de evaluación ('La Lupa'), tienes un botón dedicado para "Crear
+                        Habilidad". Puedes elegir el nombre, seleccionar entre más de 15 íconos profesionales, asignarle
+                        una categoría pedagógica y establecer cuántos puntos suma o resta. Las habilidades creadas se
+                        guardan y quedan disponibles para todas tus evaluaciones futuras.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div class="faq-item glass-card">
+                <button class="faq-question" aria-expanded="false">
+                    <span>¿Cómo funciona la alerta de 3 faltas de conducta?</span>
+                    <i class="fa-solid fa-chevron-down faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Cuando un alumno acumula tres observaciones en el rubro "Necesita Trabajo" durante una misma
+                        sesión, EduConduct emite automáticamente un aviso en pantalla y registra una alerta preventiva.
+                        Esto ayuda al docente a intervenir oportunamente y brindar la guía necesaria antes de que el
+                        comportamiento escale.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 4 -->
+            <div class="faq-item glass-card">
+                <button class="faq-question" aria-expanded="false">
+                    <span>¿Dónde se guardan los reportes PDF generados?</span>
+                    <i class="fa-solid fa-chevron-down faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Los archivos PDF se almacenan directamente en la carpeta de documentos de tu teléfono (mediante
+                        PdfService y path_provider). Al momento de generarlos, la aplicación también te ofrece la opción
+                        directa de enviarlos a imprimir mediante Wi-Fi o compartirlos por aplicaciones de mensajería y
+                        correo electrónico.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Item 5 -->
+            <div class="faq-item glass-card">
+                <button class="faq-question" aria-expanded="false">
+                    <span>¿La aplicación contiene anuncios publicitarios?</span>
+                    <i class="fa-solid fa-chevron-down faq-icon"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>No. EduConduct es una herramienta 100% profesional, limpia y libre de publicidad o distracciones,
+                        garantizando un entorno enfocado exclusivamente en la labor docente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Llamada a la acción final -->
+    <section class="cta-bottom section-pad">
+        <div class="cta-banner glass-card bg-gradient-glow text-center">
+            <h2>Transforma tu Aula Hoy Mismo con EduConduct</h2>
+            <p>Configura tus materias en poco tiempo y experimenta la tranquilidad de tener una gestión de conducta
+                organizada e inteligente en tu día a día escolar.</p>
+        </div>
+    </section>
+
+    <!-- Sección de Enlace a la Tienda (Próximamente) -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="logo-group">
+                    <img src="./assets/logo.png" alt="EduConduct Logo" class="footer-logo">
+                    <span class="logo-text">Edu<span class="highlight">Conduct</span></span>
+                </div>
+                <p class="footer-desc">El aliado digital definitivo para docentes modernos. Calificación continua,
+                    inclusión activa y reportes instantáneos.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <a href="#features">Características</a>
+                <a href="#how-it-works">Cómo Funciona</a>
+                <a href="#inclusion">USAER e Inclusión</a>
+                <a href="#reports">Reportes PDF</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Legal & Privacidad</h4>
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Términos de Uso</a>
+                <a href="#">Seguridad de Datos</a>
+                <a href="#">Licencia</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <p><i class="fa-solid fa-envelope text-cyan mr-2"></i> al068534@uacam.mx</p>
+                <p><i class="fa-solid fa-location-dot text-cyan mr-2"></i> Campeche, México</p>
+                <p class="text-sm mt-4 text-gray-400">Desarrollado con Flutter & Riverpod</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EduConduct. Todos los derechos reservados. Aplicación móvil totalmente intacta.</p>
+        </div>
+    </footer>
+
+    <!-- Vanilla JS Script -->
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
